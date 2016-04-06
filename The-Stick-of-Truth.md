@@ -1,0 +1,1 @@
+The Stick of Truth module, when installed, gives you the titular Stick of Truth (from South Park). It gives the wielder tons of health, tons of attack damage and tons of everything else. Another property exhibited by the Stick (and others named like it) is that it allows the wielder to do ANYTHING!!!

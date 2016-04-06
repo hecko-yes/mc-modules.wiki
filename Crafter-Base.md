@@ -1,0 +1,1 @@
+The Crafter Base module adds a new custom crafter. Place an armor stand on top of a crafting table in order to get one. The crafter doesn't do anything on its own (except make smoke), but other modules may use it. Developers, look for stands with the tag SCB_Crafter.

@@ -1,0 +1,1 @@
+The Loot Crates module (currently bugged) adds a new custom recipe to the game. When a golden ingot is thrown into a cauldron, a loot crate pops out. Said loot crate should contain goodies. Problem is, it doesn't. :cry:

@@ -1,0 +1,1 @@
+The Creeper Charger module is a true one-command block creation (no installation required). When put into a repeating command block, it causes creepers to become charged when they walk onto a redstone block. That's basically it.

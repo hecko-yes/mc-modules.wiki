@@ -1,0 +1,3 @@
+**WARNING! Make sure there is nothing 5 blocks east from the installer command block.**
+
+This is more of a creative mode plugin, as it requires an op-only command to generate parkour. It turns armor stands on lapis lazuli ore into Parkour Generators. When near a player with the tag SPG_CanTrigger, it will generate a random parkour step mostly in the +X direction. There are 20 different parkour steps from which the algorithm chooses and some of them have additional twists, like fences, cacti etc. Potential shortcuts can and will occur, so beware!
